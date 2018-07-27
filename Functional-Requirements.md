@@ -28,3 +28,5 @@ Users should be able to:
 * Language
 * Location
 * Genre
+
+We believe that the users of our institution will be able to use these functional requirements to better search our collection to find the information they need or desire. 
