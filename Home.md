@@ -10,7 +10,6 @@ This collection includes a sampling of episodes from the podcast My Brother, My 
 * [Users](https://github.com/lkatzmarek/good-good-repository/wiki/Users)
 * [Controlled Vocabularies and Encoding Schemes used](https://github.com/lkatzmarek/good-good-repository/wiki/Controlled-Vocabularies-and-Encoding-Schemes)
 * [Local Vocabularies](https://github.com/lkatzmarek/good-good-repository/wiki/Local-Vocabularies)
-* [Other Schemas used](https://github.com/lkatzmarek/good-good-repository/wiki/Notes-on-Developing-Our-MBMBaM-Schema)
 * [Functional Requirements](https://github.com/lkatzmarek/good-good-repository/wiki/Functional-Requirements)
 * [Application Profile Table](https://github.com/lkatzmarek/good-good-repository/wiki/Application-Profile-Table)
 
