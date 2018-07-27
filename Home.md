@@ -14,4 +14,4 @@ This collection includes a sampling of episodes from the podcast My Brother, My 
 * Functional Requirements
 * Application Profile Table
 
-Also linked is our [schema](https://github.com/lkatzmarek/good-good-repository/blob/master/mbmbam_schema.xsd) we created, the [sample records of 15 items](URL to wiki page) within the collection, and [two records that are crosswalked to Dublin Core](https://github.com/lkatzmarek/good-good-repository/wiki/Sample-Records-Crosswalked-to-Dublin-Core). 
+Also linked is our [schema](https://github.com/lkatzmarek/good-good-repository/blob/master/mbmbam_schema.xsd) we created, the [sample records of 15 items](https://github.com/lkatzmarek/good-good-repository/wiki/Sample-Records-in-MBMBaM-Schema) within the collection, and [two records that are crosswalked to Dublin Core](https://github.com/lkatzmarek/good-good-repository/wiki/Sample-Records-Crosswalked-to-Dublin-Core). 
