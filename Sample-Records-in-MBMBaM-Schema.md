@@ -10,7 +10,7 @@
 * The Escape to Margaritaville Red Carpet Extravaganza
 * Face 2 Face: Candlenights in September (2016)
 ## Video Recordings
-* **TV Show **- Season 1, Episode 3 “Tarantulas and Travis Did a Hit”
+* **TV Show** - Season 1, Episode 3 “Tarantulas and Travis Did a Hit”
 * Lin-Manuel Miranda: Guestpert w/ MBMBaM
 ## Still Images/Posters
 * Shrimp Heaven Now Poster
