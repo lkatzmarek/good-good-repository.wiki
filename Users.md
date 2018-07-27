@@ -1,2 +1,6 @@
 ### Users of the Collection
-[blah]
+Metadata for this collection could be useful in two main ways: 
+* Media scholars seeking to study a successful podcast can use the metadata to understand some of the appeal or format details without having to listen to hundreds of hours of audio material.
+* Metadata professionals can use the information and structure of the metadata records for these items as a model schema for other podcasts and podcast-related materials that may cross their paths. The metadata from this collection could serve as an example for future podcast archives, which could prove useful to both scholarly podcast-seekers and new fans.
+
+Metadata that is important for this collection includes, among other things: title, format, episode, creator, contributors, description, subjects/talking points, bits, and advertisers. Knowing these pieces of information about the objects will be helpful to us as the curator, librarian, or archivist. Users will be most likely to search for these materials by the title, creator or contributor, episode number, or subject. Since these various pieces of metadata will be very unique to this collection, these search pathways will help users find the specific item or podcast that they are seeking.
