@@ -6,7 +6,7 @@ Because the overall podcast has several recurring comedic bits which have served
 * Munch Squad
 * Guestpert
 * Candlenights
-* Sad Libraries
+* Sad Libs
 
 **Sponsors**
 
