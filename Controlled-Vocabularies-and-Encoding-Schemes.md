@@ -11,4 +11,5 @@ In creating PodCore, we borrowed and modified elements from several existing met
 * MODS: Name, Identifier, Genre
 * VRA Core: Measurements, Rights, Relation, Subject, Work Type
 * Dublin Core: Title, Date, Description, Language
+
 The standard from which we borrowed the most was VRA Core, which we felt offered opportunities to provide the most useful details without overwhelming potential users.
